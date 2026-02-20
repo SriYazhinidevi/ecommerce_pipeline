@@ -1,0 +1,25 @@
+api:
+  base_url: "https://fakestoreapi.com"
+  endpoints:
+    products: "/products"
+    users: "/users"
+    orders: "/carts"
+
+database:
+  url: "sqlite:///data/ecommerce.db"
+
+file_paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  archive: "data/archive"
+
+data_quality:
+  max_null_percentage: 0.1
+  required_columns:
+    products: ["id", "title", "price", "category", "rating_rate", "rating_count"]
+    users: ["id", "email", "username"]
+
+  value_ranges:
+    price: [0, 10000]
+    rating_rate: [0, 5]
+    rating_count: [0, 100000]

@@ -1,0 +1,189 @@
+2026-02-20 07:23:54,459 - ETLPipeline - INFO - 🚀 Starting E-commerce ETL Pipeline
+2026-02-20 07:23:54,459 - ETLPipeline - INFO - Run timestamp: 2026-02-20 07:23:54.459007
+2026-02-20 07:23:54,459 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:23:54,459 - ETLPipeline - INFO - EXTRACTION PHASE: Products
+2026-02-20 07:23:54,459 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:23:54,459 - APIExtractor - INFO - Fetching data from https://fakestoreapi.com/products (Attempt 1)
+2026-02-20 07:23:54,844 - APIExtractor - INFO - Successfully fetched 20 records
+2026-02-20 07:23:54,848 - ETLPipeline - INFO - Extracted 20 products
+2026-02-20 07:23:54,848 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:23:54,848 - ETLPipeline - INFO - TRANSFORMATION PHASE: Products
+2026-02-20 07:23:54,848 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:23:54,853 - ETLPipeline - INFO - ✓ Flattened nested rating dictionary
+2026-02-20 07:23:54,854 - DataCleaner - INFO - Initialized cleaner with 20 rows, 8 columns
+2026-02-20 07:23:54,855 - DataCleaner - INFO - Removed 0 duplicate rows
+2026-02-20 07:23:54,857 - DataCleaner - INFO - No missing values in price
+2026-02-20 07:23:54,857 - DataCleaner - INFO - No missing values in description
+2026-02-20 07:23:54,857 - DataCleaner - INFO - No missing values in category
+2026-02-20 07:23:54,857 - DataCleaner - INFO - No missing values in rating_rate
+2026-02-20 07:23:54,858 - DataCleaner - INFO - No missing values in rating_count
+2026-02-20 07:23:54,859 - DataCleaner - INFO - Standardized text in title
+2026-02-20 07:23:54,859 - DataCleaner - INFO - Standardized text in category
+2026-02-20 07:23:54,860 - DataCleaner - INFO - Standardized text in description
+2026-02-20 07:23:54,860 - DataCleaner - INFO - Cleaning complete: (20, 8) -> (20, 8)
+2026-02-20 07:23:54,865 - DataValidator - INFO - All required columns present
+2026-02-20 07:23:54,865 - DataValidator - INFO - No null values in critical columns
+2026-02-20 07:23:54,866 - DataValidator - INFO - Uniqueness validated
+2026-02-20 07:23:54,866 - DataValidator - INFO - Range validation passed for price
+2026-02-20 07:23:54,866 - ETLPipeline - INFO - ✓ Data validation passed
+2026-02-20 07:23:54,866 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:23:54,866 - ETLPipeline - INFO - LOADING PHASE: Products
+2026-02-20 07:23:54,866 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:23:54,866 - DataLoader - INFO - Loading 20 rows to table products
+2026-02-20 07:23:54,883 - DataLoader - INFO - Successfully loaded 20 rows to products
+2026-02-20 07:23:54,883 - DataLoader - ERROR - Error exporting to Parquet: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+2026-02-20 07:23:54,883 - ETLPipeline - ERROR - Failed to load data: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+2026-02-20 07:23:54,883 - ETLPipeline - ERROR - ❌ Pipeline failed: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+2026-02-20 07:24:43,664 - ETLPipeline - INFO - 🚀 Starting E-commerce ETL Pipeline
+2026-02-20 07:24:43,664 - ETLPipeline - INFO - Run timestamp: 2026-02-20 07:24:43.664129
+2026-02-20 07:24:43,664 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:24:43,664 - ETLPipeline - INFO - EXTRACTION PHASE: Products
+2026-02-20 07:24:43,664 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:24:43,664 - APIExtractor - INFO - Fetching data from https://fakestoreapi.com/products (Attempt 1)
+2026-02-20 07:24:44,016 - APIExtractor - INFO - Successfully fetched 20 records
+2026-02-20 07:24:44,021 - ETLPipeline - INFO - Extracted 20 products
+2026-02-20 07:24:44,021 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:24:44,021 - ETLPipeline - INFO - TRANSFORMATION PHASE: Products
+2026-02-20 07:24:44,021 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:24:44,027 - ETLPipeline - INFO - ✓ Flattened nested rating dictionary
+2026-02-20 07:24:44,028 - DataCleaner - INFO - Initialized cleaner with 20 rows, 8 columns
+2026-02-20 07:24:44,029 - DataCleaner - INFO - Removed 0 duplicate rows
+2026-02-20 07:24:44,039 - DataCleaner - INFO - No missing values in price
+2026-02-20 07:24:44,039 - DataCleaner - INFO - No missing values in description
+2026-02-20 07:24:44,039 - DataCleaner - INFO - No missing values in category
+2026-02-20 07:24:44,039 - DataCleaner - INFO - No missing values in rating_rate
+2026-02-20 07:24:44,040 - DataCleaner - INFO - No missing values in rating_count
+2026-02-20 07:24:44,041 - DataCleaner - INFO - Standardized text in title
+2026-02-20 07:24:44,041 - DataCleaner - INFO - Standardized text in category
+2026-02-20 07:24:44,042 - DataCleaner - INFO - Standardized text in description
+2026-02-20 07:24:44,042 - DataCleaner - INFO - Cleaning complete: (20, 8) -> (20, 8)
+2026-02-20 07:24:44,046 - DataValidator - INFO - All required columns present
+2026-02-20 07:24:44,046 - DataValidator - INFO - No null values in critical columns
+2026-02-20 07:24:44,046 - DataValidator - INFO - Uniqueness validated
+2026-02-20 07:24:44,047 - DataValidator - INFO - Range validation passed for price
+2026-02-20 07:24:44,047 - ETLPipeline - INFO - ✓ Data validation passed
+2026-02-20 07:24:44,047 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:24:44,047 - ETLPipeline - INFO - LOADING PHASE: Products
+2026-02-20 07:24:44,047 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:24:44,047 - DataLoader - INFO - Loading 20 rows to table products
+2026-02-20 07:24:44,064 - DataLoader - INFO - Successfully loaded 20 rows to products
+2026-02-20 07:24:46,522 - DataLoader - INFO - Exported 20 rows to Parquet: data/processed/products_20260220.parquet
+2026-02-20 07:24:46,522 - ETLPipeline - INFO - ✓ Data loaded successfully
+2026-02-20 07:24:46,522 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:24:46,522 - ETLPipeline - INFO - ANALYTICS PHASE
+2026-02-20 07:24:46,522 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:24:46,523 - DBExtractor - INFO - Executing query: SELECT * FROM products...
+2026-02-20 07:24:46,525 - DBExtractor - DEBUG - Database connection closed
+2026-02-20 07:24:46,525 - DBExtractor - INFO - Query returned 20 rows
+2026-02-20 07:24:46,528 - ETLPipeline - INFO - 📊 ANALYTICS RESULTS:
+2026-02-20 07:24:46,528 - ETLPipeline - INFO - --------------------------------------------------
+2026-02-20 07:24:46,529 - ETLPipeline - INFO -   Total Products: 20
+2026-02-20 07:24:46,529 - ETLPipeline - INFO -   Average Price: 162.05
+2026-02-20 07:24:46,529 - ETLPipeline - INFO -   Median Price: 56.49
+2026-02-20 07:24:46,529 - ETLPipeline - INFO -   Categories: 4
+2026-02-20 07:24:46,529 - ETLPipeline - INFO -   Price Range: $7.95 - $999.99
+2026-02-20 07:24:46,529 - ETLPipeline - INFO -   Top Category: electronics
+2026-02-20 07:24:46,529 - ETLPipeline - INFO -   Avg Rating: 3.56
+2026-02-20 07:24:46,529 - ETLPipeline - INFO -   Most Popular Product: rain jacket women windbreaker striped climbing raincoats
+2026-02-20 07:24:46,529 - ETLPipeline - INFO - --------------------------------------------------
+2026-02-20 07:24:46,529 - DataLoader - INFO - Loading 1 rows to table analytics
+2026-02-20 07:24:46,532 - DataLoader - ERROR - Error loading data to analytics: (sqlite3.OperationalError) table analytics has no column named median_price
+[SQL: INSERT INTO analytics (total_products, average_price, median_price, categories, price_range, top_category, avg_rating, most_popular_product, run_date) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: (20, 162.05, 56.49, 4, '$7.95 - $999.99', 'electronics', 3.56, 'rain jacket women windbreaker striped climbing raincoats', '2026-02-20 07:24:43.664129')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-02-20 07:24:46,532 - ETLPipeline - ERROR - Error generating analytics: (sqlite3.OperationalError) table analytics has no column named median_price
+[SQL: INSERT INTO analytics (total_products, average_price, median_price, categories, price_range, top_category, avg_rating, most_popular_product, run_date) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: (20, 162.05, 56.49, 4, '$7.95 - $999.99', 'electronics', 3.56, 'rain jacket women windbreaker striped climbing raincoats', '2026-02-20 07:24:43.664129')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-02-20 07:24:46,532 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:24:46,532 - ETLPipeline - INFO - ✅ Pipeline completed successfully!
+2026-02-20 07:24:46,532 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:31:55,850 - ETLPipeline - INFO - 🚀 Starting E-commerce ETL Pipeline
+2026-02-20 07:31:55,851 - ETLPipeline - INFO - Run timestamp: 2026-02-20 07:31:55.850902
+2026-02-20 07:31:55,851 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:31:55,851 - ETLPipeline - INFO - EXTRACTION PHASE: Products
+2026-02-20 07:31:55,851 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:31:55,851 - APIExtractor - INFO - Fetching data from https://fakestoreapi.com/products (Attempt 1)
+2026-02-20 07:31:56,884 - APIExtractor - INFO - Successfully fetched 20 records
+2026-02-20 07:31:56,889 - ETLPipeline - INFO - Extracted 20 products
+2026-02-20 07:31:56,889 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:31:56,889 - ETLPipeline - INFO - TRANSFORMATION PHASE: Products
+2026-02-20 07:31:56,889 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:31:56,897 - ETLPipeline - INFO - ✓ Flattened nested rating dictionary
+2026-02-20 07:31:56,897 - DataCleaner - INFO - Initialized cleaner with 20 rows, 8 columns
+2026-02-20 07:31:56,899 - DataCleaner - INFO - Removed 0 duplicate rows
+2026-02-20 07:31:56,901 - DataCleaner - INFO - No missing values in price
+2026-02-20 07:31:56,901 - DataCleaner - INFO - No missing values in description
+2026-02-20 07:31:56,901 - DataCleaner - INFO - No missing values in category
+2026-02-20 07:31:56,901 - DataCleaner - INFO - No missing values in rating_rate
+2026-02-20 07:31:56,901 - DataCleaner - INFO - No missing values in rating_count
+2026-02-20 07:31:56,902 - DataCleaner - INFO - Standardized text in title
+2026-02-20 07:31:56,903 - DataCleaner - INFO - Standardized text in category
+2026-02-20 07:31:56,903 - DataCleaner - INFO - Standardized text in description
+2026-02-20 07:31:56,903 - DataCleaner - INFO - Cleaning complete: (20, 8) -> (20, 8)
+2026-02-20 07:31:56,907 - DataValidator - INFO - All required columns present
+2026-02-20 07:31:56,907 - DataValidator - INFO - No null values in critical columns
+2026-02-20 07:31:56,907 - DataValidator - INFO - Uniqueness validated
+2026-02-20 07:31:56,908 - DataValidator - INFO - Range validation passed for price
+2026-02-20 07:31:56,908 - ETLPipeline - INFO - ✓ Data validation passed
+2026-02-20 07:31:56,908 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:31:56,908 - ETLPipeline - INFO - LOADING PHASE: Products
+2026-02-20 07:31:56,908 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:31:56,909 - DataLoader - INFO - Loading 20 rows to table products
+2026-02-20 07:31:56,920 - DataLoader - INFO - Successfully loaded 20 rows to products
+2026-02-20 07:31:56,920 - SchemaManager - INFO - Successfully loaded data to products
+2026-02-20 07:31:56,953 - DataLoader - INFO - Exported 20 rows to Parquet: data/processed/products_20260220.parquet
+2026-02-20 07:31:56,953 - ETLPipeline - INFO - ✓ Data loaded successfully
+2026-02-20 07:31:56,953 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:31:56,953 - ETLPipeline - INFO - ANALYTICS PHASE
+2026-02-20 07:31:56,953 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:31:56,954 - DBExtractor - INFO - Executing query: SELECT * FROM products...
+2026-02-20 07:31:56,955 - DBExtractor - DEBUG - Database connection closed
+2026-02-20 07:31:56,955 - DBExtractor - INFO - Query returned 20 rows
+2026-02-20 07:31:56,957 - ETLPipeline - INFO - 📊 ANALYTICS RESULTS:
+2026-02-20 07:31:56,957 - ETLPipeline - INFO - --------------------------------------------------
+2026-02-20 07:31:56,957 - ETLPipeline - INFO -   Total Products: 20
+2026-02-20 07:31:56,957 - ETLPipeline - INFO -   Average Price: 162.05
+2026-02-20 07:31:56,957 - ETLPipeline - INFO -   Median Price: 56.49
+2026-02-20 07:31:56,957 - ETLPipeline - INFO -   Categories: 4
+2026-02-20 07:31:56,957 - ETLPipeline - INFO -   Price Range: $7.95 - $999.99
+2026-02-20 07:31:56,957 - ETLPipeline - INFO -   Top Category: electronics
+2026-02-20 07:31:56,957 - ETLPipeline - INFO -   Avg Rating: 3.56
+2026-02-20 07:31:56,957 - ETLPipeline - INFO -   Most Popular Product: rain jacket women windbreaker striped climbing raincoats
+2026-02-20 07:31:56,957 - ETLPipeline - INFO - --------------------------------------------------
+2026-02-20 07:31:56,957 - DataLoader - INFO - Loading 1 rows to table analytics
+2026-02-20 07:31:56,959 - DataLoader - ERROR - Error loading data to analytics: (sqlite3.OperationalError) table analytics has no column named median_price
+[SQL: INSERT INTO analytics (total_products, average_price, median_price, categories, price_range, top_category, avg_rating, most_popular_product, run_date) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: (20, 162.05, 56.49, 4, '$7.95 - $999.99', 'electronics', 3.56, 'rain jacket women windbreaker striped climbing raincoats', '2026-02-20 07:31:55.850902')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-02-20 07:31:56,959 - SchemaManager - WARNING - Schema issue detected: (sqlite3.OperationalError) table analytics has no column named median_price
+[SQL: INSERT INTO analytics (total_products, average_price, median_price, categories, price_range, top_category, avg_rating, most_popular_product, run_date) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: (20, 162.05, 56.49, 4, '$7.95 - $999.99', 'electronics', 3.56, 'rain jacket women windbreaker striped climbing raincoats', '2026-02-20 07:31:55.850902')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-02-20 07:31:56,960 - SchemaManager - INFO - Attempting to migrate schema...
+2026-02-20 07:31:56,960 - SchemaManager - ERROR - Error creating backup: Not an executable object: 'CREATE TABLE analytics_backup_20260220_073156 AS SELECT * FROM analytics'
+2026-02-20 07:31:56,960 - SchemaManager - INFO - Found 3 new columns to add
+2026-02-20 07:31:56,961 - SchemaManager - ERROR - Error adding columns: Not an executable object: 'ALTER TABLE analytics ADD COLUMN most_popular_product TEXT'
+2026-02-20 07:31:56,961 - DataLoader - INFO - Loading 1 rows to table analytics
+2026-02-20 07:31:56,962 - DataLoader - ERROR - Error loading data to analytics: (sqlite3.OperationalError) table analytics has no column named median_price
+[SQL: INSERT INTO analytics (total_products, average_price, median_price, categories, price_range, top_category, avg_rating, most_popular_product, run_date) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: (20, 162.05, 56.49, 4, '$7.95 - $999.99', 'electronics', 3.56, 'rain jacket women windbreaker striped climbing raincoats', '2026-02-20 07:31:55.850902')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-02-20 07:31:56,962 - SchemaManager - WARNING - Migration failed, recreating table...
+2026-02-20 07:31:56,962 - DataLoader - INFO - Loading 1 rows to table analytics
+2026-02-20 07:31:56,966 - DataLoader - INFO - Successfully loaded 1 rows to analytics
+2026-02-20 07:31:56,966 - ETLPipeline - INFO - ==================================================
+2026-02-20 07:31:56,966 - ETLPipeline - INFO - ✅ Pipeline completed successfully!
+2026-02-20 07:31:56,966 - ETLPipeline - INFO - ==================================================

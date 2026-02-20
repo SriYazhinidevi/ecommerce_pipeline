@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+sqlalchemy
+psycopg2-binary
+pyyaml
+pytest
+great-expectations
+python-dotenv

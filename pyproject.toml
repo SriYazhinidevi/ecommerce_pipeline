@@ -1,0 +1,8 @@
+[project]
+name = "ecommerce-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11.6"
+dependencies = [
+    "pandas>=3.0.1",
+]
